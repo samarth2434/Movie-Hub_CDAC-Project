@@ -1,0 +1,36 @@
+# macOS junk
+__MACOSX/
+.DS_Store
+._*
+
+# Maven build output
+**/target/
+**/mvnw.jar
+**/.mvn/wrapper/maven-wrapper.jar
+
+# IDE — Eclipse / STS
+**/.classpath
+**/.factorypath
+**/.project
+**/.settings/
+**/.springBeans
+**/.sts4-cache
+**/.apt_generated
+
+# IDE — IntelliJ
+**/.idea/
+**/*.iws
+**/*.iml
+**/*.ipr
+
+# IDE — VS Code
+**/.vscode/
+
+# Node / React (frontend — when added)
+**/node_modules/
+**/dist/
+**/.env
+**/npm-debug.log*
+
+# OS
+Thumbs.db
