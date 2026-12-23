@@ -1,6 +1,8 @@
-package com.cdac.entities;
+package com.cdac.booking.entity;
 
-import com.cdac.enums.BookingStatus;
+import com.cdac.common.enums.BookingStatus;
+import com.cdac.show.entity.Show;
+import com.cdac.user.entity.AppUser;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotBlank;
@@ -68,5 +70,5 @@ public class Booking {
     private List<BookingSeat> bookingSeats = new ArrayList<>();
 
     @OneToOne(mappedBy = "booking", cascade = CascadeType.ALL, orphanRemoval = true)
-    private Payment payment;
+    private com.cdac.payment.entity.Payment payment;
 }

@@ -1,6 +1,8 @@
-package com.cdac.entities;
+package com.cdac.show.entity;
 
-import com.cdac.enums.ShowSeatStatus;
+import com.cdac.common.enums.ShowSeatStatus;
+import com.cdac.theatre.entity.Seat;
+import com.cdac.user.entity.AppUser;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotNull;

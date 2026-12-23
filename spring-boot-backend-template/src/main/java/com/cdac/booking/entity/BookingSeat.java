@@ -1,5 +1,6 @@
-package com.cdac.entities;
+package com.cdac.booking.entity;
 
+import com.cdac.show.entity.ShowSeat;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;

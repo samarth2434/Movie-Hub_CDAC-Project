@@ -1,4 +1,4 @@
-package com.cdac.entities;
+package com.cdac.theatre.entity;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;

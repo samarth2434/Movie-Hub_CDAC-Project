@@ -1,6 +1,6 @@
-package com.cdac.entities;
+package com.cdac.movie.entity;
 
-import com.cdac.enums.MovieStatus;
+import com.cdac.common.enums.MovieStatus;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.*;
 import lombok.*;

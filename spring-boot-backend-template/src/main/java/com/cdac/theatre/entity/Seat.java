@@ -1,6 +1,6 @@
-package com.cdac.entities;
+package com.cdac.theatre.entity;
 
-import com.cdac.enums.SeatType;
+import com.cdac.common.enums.SeatType;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;

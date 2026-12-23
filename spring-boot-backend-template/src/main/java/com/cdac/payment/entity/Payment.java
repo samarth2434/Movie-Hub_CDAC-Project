@@ -1,7 +1,8 @@
-package com.cdac.entities;
+package com.cdac.payment.entity;
 
-import com.cdac.enums.PaymentMethod;
-import com.cdac.enums.PaymentStatus;
+import com.cdac.booking.entity.Booking;
+import com.cdac.common.enums.PaymentMethod;
+import com.cdac.common.enums.PaymentStatus;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotNull;

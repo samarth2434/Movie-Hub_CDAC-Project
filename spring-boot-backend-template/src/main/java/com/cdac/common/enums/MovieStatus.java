@@ -1,4 +1,4 @@
-package com.cdac.enums;
+package com.cdac.common.enums;
 
 public enum MovieStatus {
     RELEASED,

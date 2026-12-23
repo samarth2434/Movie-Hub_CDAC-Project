@@ -1,5 +1,7 @@
-package com.cdac.entities;
+package com.cdac.show.entity;
 
+import com.cdac.movie.entity.Movie;
+import com.cdac.theatre.entity.Screen;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Min;

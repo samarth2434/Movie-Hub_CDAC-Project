@@ -1,5 +1,6 @@
-package com.cdac.entities;
+package com.cdac.theatre.entity;
 
+import com.cdac.show.entity.Show;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;

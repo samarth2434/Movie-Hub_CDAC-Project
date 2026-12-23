@@ -1,6 +1,6 @@
-package com.cdac.entities;
+package com.cdac.user.entity;
 
-import com.cdac.enums.Role;
+import com.cdac.common.enums.Role;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
