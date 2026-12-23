@@ -189,26 +189,78 @@ When a user selects seats, the backend sets the `ShowSeat` status to **LOCKED** 
 
 ## 7. Project Structure
 
+Modular (microservice-ready) layout — each feature is a self-contained package with its own entity, controller, service, repository and dto. Future mein kisi bhi module ko alag microservice mein nikalna easy hoga.
+
 ```
 MovieHub/
-├── spring-boot-backend-template/       # Spring Boot backend
+├── spring-boot-backend-template/            # Spring Boot backend
 │   ├── src/main/java/com/cdac/
-│   │   ├── entities/                   # JPA entities (AppUser, Movie, Show, ...)
-│   │   ├── enums/                      # Role, MovieStatus, SeatType, ...
-│   │   ├── repositories/               # Spring Data JPA interfaces
-│   │   ├── services/                   # Business logic
-│   │   ├── controllers/                # REST controllers
-│   │   ├── dto/                        # Request/Response DTOs
-│   │   ├── security/                   # JWT filter, SecurityConfig
-│   │   └── config/                     # AppConfig (ModelMapper, etc.)
+│   │   │
+│   │   ├── config/                          # AppConfig (ModelMapper, CORS, etc.)
+│   │   │
+│   │   ├── common/
+│   │   │   └── enums/                       # Role, MovieStatus, SeatType,
+│   │   │                                    # ShowSeatStatus, BookingStatus,
+│   │   │                                    # PaymentStatus, PaymentMethod
+│   │   │
+│   │   ├── auth/                            # JWT login/register (to be added)
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   └── dto/
+│   │   │
+│   │   ├── user/
+│   │   │   ├── entity/                      # AppUser.java
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   ├── repository/
+│   │   │   └── dto/
+│   │   │
+│   │   ├── movie/
+│   │   │   ├── entity/                      # Movie.java
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   ├── repository/
+│   │   │   └── dto/
+│   │   │
+│   │   ├── theatre/
+│   │   │   ├── entity/                      # Theatre.java, Screen.java, Seat.java
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   ├── repository/
+│   │   │   └── dto/
+│   │   │
+│   │   ├── show/
+│   │   │   ├── entity/                      # Show.java, ShowSeat.java
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   ├── repository/
+│   │   │   └── dto/
+│   │   │
+│   │   ├── booking/
+│   │   │   ├── entity/                      # Booking.java, BookingSeat.java
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   ├── repository/
+│   │   │   └── dto/
+│   │   │
+│   │   ├── payment/
+│   │   │   ├── entity/                      # Payment.java
+│   │   │   ├── controller/
+│   │   │   ├── service/
+│   │   │   ├── repository/
+│   │   │   └── dto/
+│   │   │
+│   │   └── SpringBootBackendTemplateApplication.java
+│   │
 │   └── src/main/resources/
 │       └── application.properties
-└── frontend/                           # React + Vite frontend (to be created)
+│
+└── frontend/                                # React + Vite (to be created)
     ├── src/
     │   ├── pages/
     │   ├── components/
-    │   ├── context/
-    │   └── api/
+    │   ├── context/                         # AuthContext (JWT state)
+    │   └── api/                             # Axios instance + API calls
     └── package.json
 ```
 
@@ -301,8 +353,10 @@ MovieHub/
 
 | Component | Status |
 |---|---|
-| Project setup (Spring Boot 4.x, Java 21, MySQL) | Done |
-| All JPA entities + enums | Done |
-| Repositories, Services, Controllers | Pending |
-| JWT Security config | Pending |
-| React frontend | Pending |
+| Project setup (Spring Boot 4.x, Java 21, MySQL) | ✅ Done |
+| Modular package structure (user/movie/theatre/show/booking/payment) | ✅ Done |
+| All 10 JPA entities + 7 enums | ✅ Done |
+| DB tables auto-created via `ddl-auto=update` | ✅ Done |
+| Auth module (JWT register/login) | 🔧 Next |
+| Repositories + Services + Controllers | 🔧 Pending |
+| React frontend | 🔧 Pending |
