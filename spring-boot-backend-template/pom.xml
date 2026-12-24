@@ -9,11 +9,11 @@
 		<version>4.2.0</version>
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.cdac</groupId>
+	<groupId>com.moviehub</groupId>
 	<artifactId>spring-boot-backend-template</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>spring-boot-backend-template</name>
-	<description>Spring Boot based Maven Template</description>
+	<name>moviehub-backend</name>
+	<description>MovieHub — Online Movie Ticket Booking System (Spring Boot Backend)</description>
 	<url />
 	<licenses>
 		<license />
